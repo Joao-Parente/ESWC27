@@ -1,0 +1,1 @@
+Datatype not supported to transfer through Dataspace. More info on the metadafa of the asset.

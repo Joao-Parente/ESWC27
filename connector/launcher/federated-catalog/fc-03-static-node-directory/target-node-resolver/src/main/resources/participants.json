@@ -1,0 +1,20 @@
+[
+  {
+    "name": "https://w3id.org/edc/v0.0.1/ns/",
+    "id": "SAT",
+    "url": "http://172.17.0.1:19194/protocol",
+    "supportedProtocols": ["dataspace-protocol-http"]
+  },
+  {
+    "name": "https://w3id.org/edc/v0.0.1/ns/",
+    "id": "MG",
+    "url": "http://172.17.0.1:39194/protocol",
+    "supportedProtocols": ["dataspace-protocol-http"]
+  },
+  {
+    "name": "https://w3id.org/edc/v0.0.1/ns/",
+    "id": "LULC",
+    "url": "http://172.17.0.1:49194/protocol",
+    "supportedProtocols": ["dataspace-protocol-http"]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@type": "TransferRequestDto",
+  "connectorId": "$c.connectorID",
+  "counterPartyAddress": "$c.counterPartyAddress",
+  "contractId": "$c.contract_agrement_id",
+  "protocol": "$c.protocol",
+  "transferType": "$c.transferType"
+}

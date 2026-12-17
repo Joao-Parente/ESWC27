@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@id": "$i",
+  "properties": {
+    "name": "Satellite raw data",
+    "motivation_goal":" The raw images as provided by the satellite operator, typically in L2A processing level (atmospherically-corrected values).",
+    "contenttype": "application/json",
+    "DS2C": "{\"stac_version\":\"1.0.0\",\"type\":\"Feature\",\"id\":\"$i\",\"bbox\":[176.86465735875524,-72.9927453068842,178.4336680925981,-72.0124876694908],\"geometry\":{\"type\":\"Polygon\",\"coordinates\":[[[0,0],[1,0],[1,1],[0,1],[0,0]]]},\"links\":[{\"rel\":\"collection\",\"type\":\"application/json\",\"href\":\"http://172.17.0.1:8082/collections/joplin\"}],\"properties\":{\"datetime\":\"2023-09-07 18:43:22.818\"},\"stac_extensions\":null,\"assets\":{\"thumbnail\":{\"title\":\"Thumbnail\",\"type\":\"image/png\",\"href\":\"https://roda.sentinel-hub.com/sentinel-s2-l1c/tiles/1/C/CV/2018/10/24/0/preview.jpg\",\"roles\":[\"thumbnail\"]}}}"
+  },
+  "dataAddress": {
+    "baseUrl": "http://localhost:4000/dataset",
+    "name": "123",
+    "type": "HttpData",
+    "proxyQueryParams":"true",
+    "proxyMethod": "true",
+    "proxyBody": "true",
+    "proxyPath": "true"
+  }
+}

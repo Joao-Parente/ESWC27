@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "@vocab": "https://w3id.org/edc/v0.0.1/ns/"
+  },
+  "@id": "$c.id",
+  "@type": "Asset",
+  "properties": {
+    "name": "$c.name"
+    #foreach( $key in $c.properties.stringPropertyNames())
+    ,"$key" : "$c.properties.get($key)"
+    #end
+  },
+  "dataAddress": {
+    "@type": "DataAddress",
+    "type": "AmazonS3",
+    "bucketName": "$c.bucketName",
+    "objectName": "$c.objectName",
+    "region": "eu-central-1",
+    "endpointOverride": "$c.endpointOverride"
+  }
+}
+
